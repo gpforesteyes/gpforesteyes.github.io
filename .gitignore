@@ -11,3 +11,5 @@ assets/libs/
 node_modules/
 vendor
 .idea
+# Marcas do Windows em arquivos baixados
+*Zone.Identifier
