@@ -114,7 +114,9 @@
                 </li>
               {% else %}
                 {% assign parent_link = p.permalink | remove: 'index.html' %}
-                <li class="nav-item {% if page.url contains parent_link %}active{% endif %}">
+                {%- assign fes_class = '' -%}
+                {%- if p.permalink contains '/search/' -%}{%- assign fes_class = ' nav-item-fes' -%}{%- endif -%}
+                <li class="nav-item {% if page.url contains parent_link %}active{% endif %}{{ fes_class }}">
                   {%- if p.permalink contains '://' -%}
                     {%- assign url = p.permalink -%}
                   {%- elsif p.permalink contains '/blog/' -%}

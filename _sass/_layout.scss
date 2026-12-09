@@ -51,3 +51,32 @@ body.sticky-bottom-footer {
 *****************************************************************************/
 
 // TODO: redefine projects layout.
+
+// ForestEyeSearch: botao em destaque, no fim (a direita) do menu
+#navbar .navbar-nav .nav-item-fes {
+  order: 99;
+  display: flex;
+  align-items: center;
+  margin-left: 0.75rem;
+}
+#navbar .navbar-nav .nav-item-fes .nav-link {
+  border: 2px solid var(--global-theme-color);
+  border-radius: 999px;
+  padding: 0.2rem 0.9rem !important;
+  color: var(--global-theme-color) !important;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
+}
+#navbar .navbar-nav .nav-item-fes .nav-link:hover,
+#navbar .navbar-nav .nav-item-fes .nav-link:focus-visible {
+  background-color: var(--global-theme-color);
+  color: #fff !important;
+}
+@media (max-width: 575.98px) {
+  #navbar .navbar-nav .nav-item-fes {
+    margin: 0.5rem 0 0.25rem auto;
+  }
+}
