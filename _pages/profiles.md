@@ -76,6 +76,15 @@ profiles:
     linkedin: 
     orcid: 
  
+  - image: people/anny_caroliny.jpeg
+    image_circular: false
+    more_info: >
+      <p><strong>Anny Caroliny</strong></p>
+      <p><span data-i18n="profile.role.lab_technician">Técnica de Laboratório</span></p>
+      <p>UFPR - Curitiba</p>
+    linkedin: 
+    orcid: 
+
   - image: people/carla.jpeg
     image_circular: false
     more_info: >
